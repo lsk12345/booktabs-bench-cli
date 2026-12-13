@@ -1,0 +1,4 @@
+Method,Score,Time (ms)
+Baseline,82.1,34
+"Index, v2",86.4,21
+Fast_path,89.7,16
